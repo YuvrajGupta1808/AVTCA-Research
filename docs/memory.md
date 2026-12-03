@@ -1454,3 +1454,61 @@ worktree paths in scripts or docs.
   as an old log, can be translated with `~/AVTCA-Research-backups/2026-11-15-before-history-rewrite/commit-map.txt`.
   The same folder holds the pre-rewrite bundle and the GitHub mirror. Gakshith's fork, GitHub's caches and the
   pull-request ref still hold the old history.
+
+## Wording preference: "supporting documents" (2026-12-02)
+
+Yuvraj prefers **"supporting documents"** to "supplementary" when we talk about the files that go with the
+manuscript, such as Online Resource 1 (`ESM_1.pdf`). Nothing is renamed: the file names, the paper's "Online
+Resource 1" and "Supplementary information" wording, and the journal's own upload labels stay as they are.
+
+## Submission approved; the code stays public during review (2026-12-01)
+
+Professor Sanchita reviewed the 12-page version and approved the submission (2026-11-28), and on 2026-12-01 checked
+the declarations (no funding, no competing interests). She asked whether the code should stay public while the paper
+is under review, or be promised after acceptance and shared with reviewers on request. Yuvraj preferred to keep it
+public, and she agreed to submit as is: do not make the repository private or reword the Code availability statement
+for the review. Yuvraj is the corresponding author (she left the choice to him): he does the upload and is the first
+contact for the editor and the reviewers (plan.md §22.10).
+
+## Personal e-mail in print; Research Square opt-in (2026-12-02)
+
+On Professor Sanchita's advice ("then use the personal one"), Yuvraj's personal Gmail address, which he named himself
+and which is now in `paper.tex`, replaced ygupta@sfsu.edu in the paper, Online Resource 1 and the cover letter. It is
+also his Springer Nature account and the corresponding-author address in Snapp, because the SFSU address lapses about
+June 2027. The public title block therefore holds this address and sanchitaghose@sfsu.edu. Both authors agreed to
+Research Square's In Review preprint ("you can opt in"): the submitted version will be public permanently under
+CC BY 4.0 with a DOI. Snapp facts worth knowing next time: JAIHC offers one article type ("Research") and a required
+topic (Areas 1–3; this paper is Area 1, problem-driven methods); the abstract Snapp extracts keeps LaTeX macros
+(`\ournet{}`, `\%`) and must be fixed in the field; the contributions, competing-interests and data statements typed
+into Snapp replace the manuscript's; Snapp compiled with pdfTeX 1.40.29, not the TeX Live 2021 of Springer's FAQ.
+The policy and terms checkboxes are Yuvraj's own attestations (plan.md §22.11).
+
+## The network's share of 70.29 is clear only with threshold decoding (2026-12-03)
+
+Checked after five outside review points (plan.md §22.12), from saved outputs. TF + GBM without the network: 67.77 ±
+0.66 with thresholds, 68.57 ± 0.54 with argmax. AVB-Engage with argmax: 68.57 ± 0.31. So the network adds about 2.5
+points over the behavior pair under thresholds; under argmax 0.00 at the paper's 0.6/0.2/0.2 and +0.72 at equal
+thirds (69.30 ± 0.25), not significant. Video-only network in the fusion: 69.27 ± 1.52,
+so audio is worth +1.02 inside the final system (two of three seeds +0.1 to +0.3; zero with argmax). Validation top-1
+of AVB-Engage is 69.69 (thresholds fitted on it) / 68.22 (argmax), below ST-GCN and PriorNet. All participant-level
+intervals of these differences include zero. The video-only logits of all nine networks are already in
+`results/paper_jaihc/sigtest/*.npz` (validation and test), so such checks need no GPU. The EmotiW 2023 overview paper
+may hold a seventh test-split number (MARLIN + MLP, 62.00; unconfirmed, PDF not reachable from here). In the paper since
+2026-12-03: one sentence in §5.4.3 and Table S13 of Online Resource 1 (both decoders), from
+`scripts/paper/fusion_components.py`; the "1.5–5.2 points higher on validation" clause of §5.1 was removed. Left out
+by Yuvraj's choice (he does not want changes that only weaken the paper): the decoding-gain range in the abstract, the
+validation accuracy, the star wording, the EmotiW sentence. A comparison goes in with both decoders or not at all.
+He wants `.tex` files edited with the Edit tool, not with shell commands.
+
+## 69.29: a published EngageNet test number that was overlooked (2026-12-03)
+
+Table 5 of the EngageNet paper has a third row, "Train+Validation 69.29": the fusion baseline retrained on the
+training and validation splits together (the table does not name the evaluation split; test is the only one left).
+From August to December every document said "67.61 is the best published test-split result". The paper now compares
+against "the best baseline trained on the training split" (abstract, §5.1, §5.3, Conclusion, Fig. S1, cover letter,
+root README) and gives the 69.29 in note a of Table 1 and in §5.1; 70.29 is still above it. Two more wording facts
+from the same check: the AVT-CA code this repository was forked from already trains with input-level modality
+dropout by default (`--mask softhard`), so the Fig. 2 caption says the starred blocks "differ from AVT-CA", and
+§3.1.5 says "a token-level form of modality dropout". Lesson: read every row of a source table, and check a
+"best published" claim against the dataset paper itself each time it is restated. Overleaf, the PDFs and both zips
+hold the 2026-12-03 version; the Snapp draft does not yet.

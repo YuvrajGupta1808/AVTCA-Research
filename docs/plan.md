@@ -2970,12 +2970,12 @@ Commit it with the paper so every number traces to committed code.
 |---|---|---|---|
 | JF1 | Apply F1–F15 to the final folder, recompile, confirm 12 pages | Claude | **done 2026-11-13** (12 pp, abstract 246 words) |
 | JF2 | Apply F16–F26 | Claude | **done 2026-11-13** (arXiv DOI links left out for page space) |
-| JF3 | draw.io edits D1–D3; decide D4 | Claude / Yuvraj | D1–D3 **done 2026-11-13** (21.13); D4 open — both diagrams are generated from code written with Claude (the AI statement says so); keeping that against Professor Sanchita's "not AI-generated" rule is the authors' call |
-| JF4 | Title block, declarations, AI statement (A1–A2) | Yuvraj / Professor Sanchita | declarations **written 2026-11-14** (21.20), on Overleaf the same day; **title block filled 2026-11-14** (21.21: Yuvraj corresponding, both Dept. of Computer Science, SFSU), on Overleaf the same day (12 pp; judge the layout there, not in the tectonic build); open: Professor Sanchita confirms her line and the contribution split |
+| JF3 | draw.io edits D1–D3; decide D4 | Claude / Yuvraj | D1–D3 **done 2026-11-13** (21.13); D4 **closed 2026-11-28**: both diagrams are generated from code written with Claude (the AI statement says so), and Professor Sanchita approved the version that contains them (§22.10) |
+| JF4 | Title block, declarations, AI statement (A1–A2) | Yuvraj / Professor Sanchita | declarations **written 2026-11-14** (21.20), on Overleaf the same day; **title block filled 2026-11-14** (21.21: Yuvraj corresponding, both Dept. of Computer Science, SFSU), on Overleaf the same day (12 pp; judge the layout there, not in the tectonic build); **approved**: Professor Sanchita reviewed the current version and approved the submission on 2026-11-28, and checked the declarations on 2026-12-01 (§22.10) |
 | JF5 | Paired significance tests for the supplement (21.5) | Claude | **done 2026-11-13** (Section S13, Tables S11–S12; 21.10) — committed `8b5b6f1` |
 | JF6 | Cleanup steps 2–6 of 21.7, with the archive commit | Claude | **done 2026-11-13** (archive `4dcf929`; fixes + cleanup `0ff89c8`) |
 | JF7 | Commit the paper's analysis scripts | Claude | **done 2026-11-13** (`4dcf929`) |
-| JF8 | Submission bundle (A3); upload the fixed folder to Overleaf | Claude / Yuvraj | bundle and Overleaf **done 2026-11-13** (21.14); the journal upload itself waits for JF4; unused old Overleaf files deleted |
+| JF8 | Submission bundle (A3); upload the fixed folder to Overleaf | Claude / Yuvraj | bundle and Overleaf **done 2026-11-13** (21.14); the journal upload itself is Yuvraj's (corresponding author), unblocked since 2026-12-01; unused old Overleaf files deleted |
 | JF10 | Figs. 2–3 improved: generated 84-mm Fig. 3 (21.17); Fig. 2 redesigned in the token-and-lane style after a survey of the papers' architecture figures (21.18) | Claude | **done 2026-11-14** (12 pp, p. 12 unchanged); on Overleaf the same day (same layout); committed `073b06b` and pushed 2026-11-14 |
 | JF9 | Fig. 1 with the real data of one test clip; Figs. 1–2 relettered in FreeSans (21.15) | Claude | **done 2026-11-14** (21.15–21.16; Fig. 1 now 102 mm, 12 pp); all changed files on Overleaf (12 pp, 0 errors, same layout as local); committed `073b06b` and pushed 2026-11-14 |
 
@@ -3609,3 +3609,305 @@ the EfficientFace weights; shorten §20; attribute the three commits from anothe
   trial merge (`git merge-tree`) was clean, and its tree is identical to `development`'s. `main`'s two extra commits are
   earlier merges that add no content. The repository root, which the paper's Code availability statement links, now
   shows the paper's README and code.
+
+### 22.10 Supporting documents re-checked against the JAIHC guidelines (2026-12-02, Yuvraj: "do we need something more in order for this to happen?")
+- **Nothing more to prepare.** The guidelines (link.springer.com/journal/12652/submission-guidelines, read 2026-12-02)
+  ask for editable source files, figures named `Fig1`–`Fig3`, a data availability statement and the declarations; all
+  are present. Supplementary material is optional; it must be cited as "Online Resource" and given a caption (paste the
+  paper's Supplementary information paragraph into the form). The cover letter carries the preprint disclosure.
+- **Not requested:** an anonymized manuscript or a separate title-page file (the guidelines name no double-anonymous
+  review, and the template's title block is the title page), highlights, a graphical abstract, permissions (every
+  figure is ours) and ethics documents (only if the editor asks).
+- **Entered in the submission system, not uploaded:** author contributions and competing interests (required), funding
+  (required; none), suggested reviewers (optional, institutional e-mails), ORCID iDs (recommended, not mandatory).
+- **Professor Sanchita's sign-off (2026-11-28 and 2026-12-01).** She reviewed the current version and approved the
+  submission, and she checked the declarations (no funding, no competing interests). She asked whether the code should
+  stay public during review or be promised after acceptance and shared with reviewers on request; Yuvraj preferred to
+  keep it public, and she agreed to submit as is. Yuvraj stays the corresponding author (she left it to him) and does
+  the upload. Her ORCID iD, 0000-0003-0883-5718, goes into the submission form. JF3 (D4) and JF4 are closed.
+- **Left for the upload:** Overleaf's paper PDF as `paper.pdf`, and a cover letter recompiled on the day of submission:
+  `cover_letter.tex` sets no date, so the letter prints the day it is compiled (our local and zipped copies say
+  November 14, 2026; its text last changed on 2026-11-14, committed 2026-11-15). The LaTeX source is the manuscript
+  upload (the journal wants editable source files); add Overleaf's `output.bbl`, renamed `paper.bbl`, in case the
+  system does not run BibTeX, and approve the system-built PDF only after checking its 12 pages, reference list and
+  figures. `ESM_1.pdf` stays a PDF: supplementary files are published as received.
+
+### 22.11 JAIHC submission through the journal's portal (2026-12-02, Yuvraj: "start applying … using Claude in Chrome … plan steps and then do it … record whatever you do")
+Claude drives Yuvraj's Chrome and records each browser stage as a GIF. Yuvraj signs in himself (Claude never types a
+password) and gives the go-ahead before the final submit, which cannot be undone.
+
+**Plan**
+1. **Overleaf = repository.** Overleaf's history shows no edit after the 2026-11-15 upload, and the SHA-256 of
+   `paper.tex`, `supplementary.tex`, `references.bib`, `sn-jnl.cls`, `sn-basic.bst` and `cover_letter.tex` on Overleaf
+   equals the local files.
+2. **Portal.** "Submit manuscript" from link.springer.com/journal/12652; Yuvraj signs in.
+3. **Article data.** Type: original research article. Title, abstract and the six keywords exactly as in `paper.tex`.
+4. **Authors and declarations.** Yuvraj Gupta (corresponding; his personal Gmail address since 2026-12-02) and Sanchita Ghose
+   (sanchitaghose@sfsu.edu, ORCID 0000-0003-0883-5718), both Department of Computer Science, San Francisco State
+   University. Funding: none. Competing interests: none. Contributions, data and code availability: as in the paper.
+   Preprint: yes, the GitHub repository. Suggested reviewers: none unless the form requires them.
+5. **Files.** LaTeX source `paper.tex`, `references.bib`, `sn-jnl.cls`, `sn-basic.bst`; figures `Fig1`–`Fig3` (.eps,
+   and .pdf where accepted); `ESM_1.pdf` as supplementary material, captioned with the paper's Supplementary
+   information paragraph; the cover letter.
+6. **Built PDF.** 12 pages, the reference list and Figs. 1–3. If the references are missing, add Overleaf's
+   `output.bbl` as `paper.bbl` and rebuild.
+7. **Submit** only after Yuvraj's go-ahead.
+8. **Record** the manuscript number, the date and the GIFs here, in `progress.md` and in memory.
+
+**Log**
+- **Overleaf = repository (checked 2026-12-02).** The project list shows the last change 17 days ago (2026-11-15, by
+  Yuvraj: the verified upload). Each file was fetched from the project and hashed (SHA-256): `paper.tex`,
+  `supplementary.tex`, `references.bib`, `sn-basic.bst`, `Fig1`–`Fig3` (.eps and .pdf), `figures/fig_colors.tex` and
+  `cover_letter.tex` equal the repository. `sn-jnl.cls` differs only in its line endings (the repository keeps the
+  template's CR-only endings, Overleaf stores LF); the text is identical. Overleaf's `README.md` equals `HEAD`.
+- **Submission system.** JAIHC's "Submit your manuscript" opens Snapp (submission.springernature.com). Springer's LaTeX
+  author-support page: Snapp needs the source as one .zip that compiles with pdfLaTeX (TeX Live 2021); the bibliography
+  goes as .bib + .bst or as a .bbl, the .bbl being the most reliable. Overleaf's Submit dialog for the Springer template
+  likewise offers a "project ZIP with submission files (e.g. .bbl)".
+- **Upload zip built** (`AVB-Engage_LaTeX_source.zip`, 11 files, flat, 1.32 MB): `paper.tex`, `paper.bbl` (Overleaf's
+  `output.bbl` of the paper build, 7,556 bytes, 23 entries, every cited key present), `references.bib`, `sn-jnl.cls`
+  (LF, as on Overleaf), `sn-basic.bst`, `Fig1`–`Fig3` (.pdf and .eps). Every file equals the Overleaf copy by SHA-256.
+  `ESM_1.pdf` unchanged. GIF 1 (`01_overleaf_check_and_portal.gif`) records the Overleaf check and the way to the portal.
+- **Sign-in:** Yuvraj's SFSU address stays active until about June 2027 (one year after his June 2026 graduation), which
+  may not cover the whole process, so the Springer Nature account uses his personal Google account; journal mail
+  (confirmation, decisions, reviews, proofs) goes to the account's address. The earlier plan to keep ygupta@sfsu.edu in the
+  paper and the supplement until the proof stage was dropped on 2026-12-02, on Professor Sanchita's advice (below).
+- **Upload prepared; sign-in deferred (2026-12-02).** Yuvraj will ask Professor Sanchita which e-mail to use before
+  signing in. Meanwhile: the copy-paste form answers (title, abstract, keywords, authors, declarations, supplement
+  caption), generated from `paper.tex`, are in `submission/README.md` ("Snapp form answers"); the upload zip is kept as
+  `submission/AVB-Engage_LaTeX_source.zip` (git-ignored); a static check found no LaTeX command newer than Snapp's TeX
+  Live 2021 in `paper.tex` or `sn-jnl.cls`, and the paper loads only standard packages. Open: the e-mail choice and
+  Snapp's optional Research Square preprint (Professor Sanchita), the cover letter recompiled on the day, then steps
+  2–8 of the plan (all settled on 2026-12-02, below).
+- **Professor Sanchita's answers (2026-12-02, Discord; Yuvraj: "We go ahead with this").** Print Yuvraj's personal
+  e-mail in the paper ("then use the personal one": the SFSU address lapses about June 2027) and opt in to Research
+  Square's In Review preprint ("you can opt in"). Yuvraj named the address himself: his personal Gmail address, now in
+  `paper.tex`.
+- **Personal e-mail in the sources (2026-12-02).** `ygupta@sfsu.edu` was replaced by that address in `paper.tex` and
+  `supplementary.tex` (title block) and `submission/cover_letter.tex` (signature), one occurrence each; nothing else
+  changed. Rebuilt with tectonic, as before: paper 12 pp and supplement 12 pp, the text of every page identical to the
+  approved builds apart from the address (no reflow; the e-mail line stays one line); cover letter 1 p, dated
+  December 2, 2026. The new PDFs replace `paper.pdf`, `ESM_1.pdf` and `submission/cover_letter.pdf` (git-ignored).
+  `AVB-Engage_LaTeX_source.zip` was rebuilt with the new `paper.tex` (47,125 bytes, SHA-256 `5c422dde…`); its other
+  ten files are unchanged.
+- **Overleaf mirrored (2026-12-02; GIF 3 `03_overleaf_personal_email.gif`).** The same one-line change was made in the
+  three files on Overleaf, and each now equals the repository by SHA-256 (`paper.tex` `5c422dde…`, `supplementary.tex`
+  `3f58179b…`, `cover_letter.tex` `995a4573…`). Overleaf's pdfLaTeX builds: paper 12 pp, 0 errors, 0 overfull boxes,
+  only the three known hyperref bookmark warnings, the new address on one line on p. 1, `output.bbl` unchanged
+  (= `paper.bbl`); supplement 12 pp; cover letter 1 p. The project was left compiled on `paper.tex`.
+- **Springer Nature account (2026-12-02; GIF 2 `02_springer_sign_in.gif`).** Yuvraj signed in with Google (his
+  personal Gmail) and created a new Springer Nature account himself; Snapp then showed JAIHC's "Start a new submission".
+- **Snapp draft filled (2026-12-02; GIFs 4–5 `04_snapp_files_and_details.gif`, `05_snapp_authors_declarations_review.gif`).**
+  Article type "Research" (the only option); peer review single anonymous. *Files:* manuscript
+  `AVB-Engage_LaTeX_source.zip`; supplementary material `ESM_1.pdf` (Snapp asks for no caption); no related files.
+  *Details:* no collection; topic "Area 1. Problem-driven methodological innovations" (JAIHC's aims and scope: new AI
+  methods developed for a specific application; Area 2 is general-purpose methods, Area 3 evaluation and
+  benchmarking); title extracted correctly; the extracted abstract kept `\ournet{}` (3×) and `\%` (2×), which were
+  replaced in the field, so it now equals the paper's abstract (SHA-256 of the text equals the README copy); cover
+  letter uploaded. *Authors:* institution San Francisco State University, San Francisco, United States, Department of
+  Computer Science, primary for both authors; Yuvraj is the primary corresponding author with his Gmail address,
+  Sanchita Ghose has sanchitaghose@sfsu.edu (this form has no ORCID field); the contributions statement is the paper's
+  (Snapp's copy replaces the manuscript's). *Declarations:* no competing interests; not published or under
+  consideration elsewhere; no third-party material; research data used, with the paper's data availability statement;
+  no acknowledgements (the paper has none); no funding. *Review:* Research Square In Review **opted in**. Snapp's only
+  warnings are the three hyperref bookmark warnings.
+- **Snapp's generated PDF checked (2026-12-02)**, read inside the page without downloading it: pdfTeX 1.40.29 (a
+  newer TeX Live than the 2021 named in Springer's FAQ; the "Skia/PDF" producer strings in it belong to the draw.io
+  figures), 12 pp A4; p. 1 reads "*Corresponding author(s). E-mail(s): [the Gmail address]; Contributing authors:
+  sanchitaghose@sfsu.edu;"; the old address appears nowhere; Figs. 1–3 on pp. 2, 4 and 10; References from p. 11,
+  the last entry (Zhao et al. 2021) on p. 12. That is the layout of the local build.
+- **Left for Yuvraj before Submit:** check the generated PDF himself ("Download generated PDF for review", top of the
+  Review step), as he asked; tick the two attestations in the Declarations step (the publishing-model policy; the
+  corresponding author has read the journal policies) and "By submitting my article I agree with the publishing terms
+  and conditions" in the Review step; then "Submit manuscript", his go-ahead. Afterwards record the manuscript number
+  and the date here.
+- **ORCID (2026-12-02).** Snapp's JAIHC form has no ORCID field: "ORCID" appears nowhere on its Authors, Declarations
+  or Review steps, so Professor Sanchita's iD (0000-0003-0883-5718) is not in the draft, and the paper prints no ORCIDs
+  (decided 2026-11-14). Springer Nature links an ORCID iD through the person's own Springer Nature account (Personal
+  Profile, "Create/Link an Open Researcher Contributor ID", then authorising on ORCID), so only she can link hers. This
+  does not block the submission (ORCID is recommended, not mandatory); to be safe, she links it before acceptance.
+
+### 22.12 Five outside review points checked against the paper and the saved outputs (2026-12-03, Yuvraj: "What are your points on these?")
+
+Yuvraj pasted five review points (audio barely helps; the network's share is unclear; the test set guided choices;
+the comparison is thin; the two starred additions are not ablated). Every fact they cite is already in the paper;
+what they add is four numbers the paper does not report. These were computed from the saved member outputs with the
+functions of `scripts/fullclip/fuse_members.py` (same coordinate threshold search, fitted on validation; the 70.29 ±
+0.14 of the paper reproduces first). The video-only logits were recomputed on GPU 1 and equal the stored
+`results/paper_jaihc/sigtest/A_av_s*.npz` exactly (max difference 0.0), so nothing here needs a GPU. **Nothing in the
+paper was changed.** The script is ad hoc (session scratchpad); if the numbers go into the paper it becomes a
+`scripts/paper/` script first.
+
+| System (test top-1, 3 seeds) | Thresholds | Argmax |
+|---|---|---|
+| AVB-Engage, 0.6/0.2/0.2 (paper) | 70.29 ± 0.14 | **68.57 ± 0.31** |
+| Video-only network + TF + GBM, 0.6/0.2/0.2 | **69.27 ± 1.52** (67.51, 70.12, 70.17) | 68.54 ± 0.40 |
+| TF + GBM, 0.5/0.5, no network | **67.77 ± 0.66** | 68.57 ± 0.54 |
+| TF + GBM, weight selected on validation | 67.35 ± 0.33 | 68.54 ± 0.84 |
+| 98-d: GBM alone / TF + GBM 0.5/0.5 / network + TF + GBM 0.6/0.2/0.2 | 68.88 / 68.71 ± 0.80 / 69.84 ± 0.41 | 68.13 / 68.81 ± 0.69 / 68.48 ± 0.46 |
+
+Paired on the same clips (exact McNemar per seed; bootstrap over the 26 participants, 20,000 draws, seed-mean difference):
+
+| Comparison | Mean | Per seed (McNemar p) | Participant 95% interval |
+|---|---|---|---|
+| Audio inside the final system (full − video-only fusion), thresholds | +1.02 | +2.66 (0.0001), +0.13 (0.84), +0.27 (0.44) | −0.2 to +2.5 |
+| The same with argmax | +0.03 | −0.18, +0.09, +0.18 | −0.6 to +0.7 |
+| Share of the network (full − TF+GBM), thresholds on both | +2.51 | +1.95 (0.014), +2.17 (0.006), +3.41 (0.0001) | −1.3 to +5.9 |
+| The same with argmax on both | 0.00 | +0.22, −0.31, +0.09 | −3.9 to +3.5 |
+| Decoding on the fused system (thresholds − argmax) | +1.71 | +1.60 (0.020), +1.37 (0.056), +2.17 (0.002) | −1.0 to +5.3 |
+
+Validation top-1 (1,071 clips, 11 participants): AVB-Engage 69.69 ± 0.23 with its thresholds (fitted on that split,
+so optimistic) and 68.22 ± 0.29 with argmax; network alone 68.25 / 67.91. Against the validation rows of Table 1 this
+is level with TCCT-Net (68.91) and VE-MD (68.98) and below Ordinal ST-GCN (71.24) and PriorNet (73.58).
+
+Reading:
+- **Audio (point 1).** Now tested. The sign is positive in all three seeds, but two of the three differences are 0.1–0.3
+  points, the mean is carried by seed 1 (whose video-only fusion transfers its thresholds badly), and with argmax the
+  difference is zero. The claim stays "small, consistent in sign, not significant"; audio cannot be credited with
+  part of the 70.29.
+- **Network (point 2).** The network adds about 2.5 points to the two behavior models with threshold decoding. With
+  argmax on both sides the answer depends on the weights: 0.00 at the paper's 0.6/0.2/0.2 (which were chosen for
+  threshold decoding), +0.72 at equal thirds (69.30 ± 0.25 against 68.57 ± 0.54; per seed +1.02, +0.31, +0.84,
+  McNemar p 0.06–0.62; participant interval −0.8 to +2.1). So under argmax the share is between 0 and about 0.7
+  points and not significant (corrected the same day: the first reading said "adds nothing" from the fixed weights
+  alone). Equal thirds with thresholds: +1.61 (−0.0 to +3.2). The paper's 69.15 for the 98-d fusion is with validation-selected weights over eight
+  networks; with the paper's own fixed weights and three seeds it is 69.84 ± 0.41, so "98-d fuses worse" is not a
+  finding either.
+- **Decoding (point 3).** The fused system with argmax is 68.57 ± 0.31, so thresholds add 1.71 points to the final
+  system as well; with argmax the margin over the best baseline (67.61) is 0.96 points. The abstract gives only 1.99.
+  The control recipe (G00) and the recipe without the sampler (G01) have no saved logits; fusing them needs one
+  inference pass each (about 7 min) and would show whether the headline depends on the test-selected sampler.
+- **Comparison (point 4).** The ICMI 2023 proceedings list three EmotiW papers: the challenge overview and two
+  group-emotion papers, no participant paper on the engagement task; the challenge site's results and accepted-papers
+  pages still say "To be updated". The overview paper (already cited as `dhall2023emotiw`) is reported by a search
+  snippet to give a MARLIN + MLP baseline of 65.54% validation (confirmed on the challenge page) and 62.00% test on
+  the same 7,983 / 1,071 / 2,257 split; the PDF could not be opened from here (ACM and UNSW return 403), so **the
+  62.00 is unconfirmed**. If it holds, §4.2 "the six baselines …, to our knowledge the only published results on the
+  official test split" needs the challenge baseline added (it is below 67.61, so the comparison does not change).
+  Yuvraj expected the overview paper in `papers/` (git-ignored); it is not there or anywhere under the home
+  directory, and a direct download was refused, so it has to be added by hand before the 62.00 can be checked.
+  The two local papers that mention it give no such number: `papers/EngageNet.pdf` cites EmotiW 2020 only, and
+  `papers/CMOSE Citations/GLP .pdf` says the official test labels are not public and re-partitions the training and
+  validation sets (5,443 / 1,427 / 1,074), which matches the Table 1 footnote.
+- **Starred steps (point 5).** True and already stated in §5.7 and the Fig. 2 caption. Two single runs would not
+  settle it (seed s.d. 0.45; three seeds per arm, six runs, and neither switch is a command-line option yet), and the
+  warm start was itself trained with both steps, so a fine-tune ablation tests less than it seems. Also, the
+  attention blocks have no positional encoding (`models/transformer.py`), so cross-attention cannot use the index
+  correspondence that the alignment creates; the alignment changes the audio resolution and the padding handling.
+  Rewording the stars as "differences from AVT-CA, not evaluated" costs nothing.
+
+The saved member outputs are git-ignored (`results*/`), so a referee cannot recompute these rows from the public
+repository without retraining; they can only ask for them.
+
+**Decision and changes (2026-12-03, Yuvraj: "apply whichever sections you think needs to be improved … skip the
+emoti … last 3 points … weakening").** Applied, with the Edit tool as he asked for `.tex` files:
+- `scripts/paper/fusion_components.py` (new; reads stored outputs, reuses `fit_thresholds`, `mcnemar`, `holm` and the
+  participant bootstrap) → `results/paper_jaihc/fusion_components.json`; it reproduces every number of the tables
+  above. README row added. 70 script tests pass.
+- `supplementary.tex`: paragraph "Members of the fusion" at the end of S13 and **Table S13** (four systems × two
+  decoders: AVB-Engage 70.29 / 68.57; video-only network + TF + GBM 69.27 / 68.54; TF + GBM 67.77 / 68.57; equal
+  thirds 69.39 / 69.30), abstract sentence and header comment. No existing table or section number changes.
+- `paper.tex`: one sentence in §5.4.3 giving the no-network fusion under both decoders and the video-only fusion
+  with its three per-seed differences; in §5.1 the clause "on which the same baseline model scores 1.5–5.2 points
+  higher" removed, because AVB-Engage itself is not higher on validation (69.69) and the validation number is not
+  reported; header comment.
+- Build (tectonic, clean copy): paper **12 pages**, the right column of p. 12 now ends at 614 pt instead of 556 pt
+  (about 5 free lines left locally, was about 11); supplement 12 pages; no "??", no overfull box. A first version with
+  two sentences (one in §5.4.1) ran to 13 pages by one line and was shortened. `paper.pdf` and `ESM_1.pdf` replaced.
+
+Not changed, by Yuvraj's choice: the abstract's decoding gain (stays 1.99 without the range; the range is in
+§5.3), the validation accuracy of AVB-Engage (not reported), and the EmotiW question of §4.2 (the 62.00 is
+unconfirmed and the overview paper is not on disk). The star wording of Fig. 2 was also left at this point; it and
+the last sentence of the abstract were changed later the same day, for accuracy only (below).
+
+**Correctness pass on the additions (2026-12-03, Yuvraj: "Is everything stated correct … that is what I want").**
+Every number of the new sentence, the S13 paragraph and Table S13 was compared with `fusion_components.json` at full
+precision. One slip, mine: "p ≤ 0.014 on every seed" where the largest p is 0.01415; now "p < 0.015". The 68.57 of
+AVB-Engage with argmax and of TF + GBM with argmax are equal exactly (same number of correct clips over the three
+seeds). Table S13's caption now says "with all three members and with one member removed" (two of its four rows are
+full systems). No trace of the removed 1.5–5.2 clause elsewhere. Rebuilt: 12 pp each, no "??", no overfull box.
+Older statements re-checked because the review touched them: the Fig. 2 caption holds against `papers/Avtca.pdf`
+(no modality dropout and no pooling of audio onto the video frames in AVT-CA); **§4.2 "to our knowledge the only
+published results on the official test split" is the one sentence not vouched for** (a second search did not
+confirm or refute the 62.00 of the EmotiW 2023 overview paper). The abstract's "best published test-split result"
+(67.61) holds either way. The rest of the paper was not re-derived today (last full check 2026-11-13/14).
+
+**Accuracy check of the statements left unchanged (2026-12-03, Yuvraj: "leave out [EmotiW] … the abstract should
+give correct value, [Fig. 2] star wording should be correct … be accurate and update overleaf … pushing to
+development, merging into main").**
+- **A seventh published test number, overlooked since August: 69.29.** Table 5 of the EngageNet paper
+  (`papers/EngageNet.pdf`, p. 6) has three rows for the fusion model: Validation 68.49, Test 66.5, and
+  "Train+Validation 69.29" ("We also learnt a model by training on Train and Val sets together and observe an
+  increase in performance"). The table does not name the split of the 69.29; with validation in the training data
+  the only held-out split is test. So "67.61% for the best published test-split result" (abstract) was not exact.
+  AVB-Engage (70.29, every seed above 70.1) is still above it. Fixed, each wording true under either reading of
+  the 69.29:
+  - abstract: "against 67.61% for the best baseline trained on the training split" (249 words; limit 250);
+  - §4.2: "the only published models evaluated on the official test split" (was "results");
+  - Table 1: note a on the fusion row, "69.29 if retrained on training + validation data"; the EmotiW note is now b;
+  - §5.1: "against 67.61% for the best baseline (69.29% for the fusion baseline retrained with the validation
+    split added)";
+  - §5.3: "the two best baselines" (was "the two best published baselines"); 67.61 − 66.50 = 1.11 unchanged;
+  - Conclusion: "70.29% against 67.61% on the same training data";
+  - Fig. S1 caption, cover letter, root README table: "best published baseline trained on the training split".
+  Contribution 3 ("exceeds the best published test-split result") stays: it holds for 69.29 too.
+- **Fig. 2 caption.** The figure stars four blocks: per-sample alignment, modality dropout, late fusion, expected
+  level. "Steps that this work adds to AVT-CA" was right for three. For modality dropout it was not exact: the
+  AVT-CA code this repository was forked from (`opts.py` at commit 2433c2d) already trains with Chumachenko's
+  input-level modality dropout by default (`--mask softhard`), although the AVT-CA paper does not describe it
+  (`papers/Avtca.pdf`: no "modality dropout"). This work replaces it by a per-sample dropout of the token
+  sequences inside the network. The caption now reads "Blocks marked with a star differ from AVT-CA" (still 7
+  lines; a statement about the starred blocks only, because unstarred steps differ too: block B, and the attention
+  pooling with concatenation where the AVT-CA paper has max pooling and addition), and §3.1.5 says "a token-level
+  form of modality dropout", so that the citation of Chumachenko et al. does not read as if the p = 0.15 token form
+  were theirs.
+- **Abstract, other values.** Checked against the result files: seven of nine networks (one tie, one −0.13),
+  1.99 (64.27 → 66.27), "about four points" (4.02), 70.29, MAE 0.401. The six baseline values of Table 1 were read
+  again in `papers/EngageNet.pdf` (61.84, 65.16, 65.60, 67.61, 65.2, 66.5).
+- **Space.** The first wording of these fixes ran to 13 pages (8 lines over); the 69.29 clause of §4.2 was dropped
+  (it is in Table 1 and §5.1), the note shortened to one line, and the §5.4.3 sentence of this morning tightened
+  (it now reads "Without the network, the two behavior models reach 67.77% with thresholds and 68.57% with argmax,
+  against 70.29% and 68.57% for AVB-Engage, and setting the audio tokens of the network to zero lowers the fused
+  accuracy by 2.66, 0.13 and 0.27 points on the three seeds (Table S13)"). Local build: 12 pages, right column of
+  p. 12 ends at 614 pt (about 5 free lines).
+
+- **Two independent checks (sub-agents, read-only; one per document; about 16 minutes each).** Each traced every
+  number and factual statement to its source and recomputed the fusion tables, both McNemar tables, the participant
+  bootstraps, Fig. S1 and Tables S4 and S6 from the stored outputs.
+  - *Main text:* no numeric mismatch (abstract 7 statements, Section 3 about 45, Section 4 about 25, Section 5
+    about 95, Tables 1–3 in full, 21 pointers to Online Resource 1). Its remarks led to the caption and §3.1.5
+    wording above. Noted and left: the three cross-modal exchanges match the AVT-CA *paper* (its Sections III-B to
+    III-D), which is what the manuscript cites; AVT-CA's released code at the fork point (2433c2d) had one
+    cross-modal exchange and a shared self-attention, and the other two exchanges were implemented in this
+    repository (42f2845).
+  - *Online Resource 1:* five small mismatches, all fixed in `supplementary.tex`:
+    Table S10 "AV + GBM, validation, thresholds, step 0.05" 69.12 ± 1.55 → **± 1.56** (s.d. 1.557);
+    Table S2 "No label smoothing" adjacent accuracy 91.44 → **91.45** (2063/2256 = 91.445);
+    Section S5: the learning-rate run (G05) also switches on gradient clipping (5.0), now stated;
+    Section S11: frames without a detected face have zero action-unit and gaze channels but a constant head-pose
+    value (−0.401, 0.463, 0.001), not zeros in all 22 channels, now stated;
+    Table S8: footnote on the participant row ("as reported by the dataset authors; the released training folder
+    holds 91 subject numbers").
+  - Not checkable locally (unchanged): the four validation-split numbers of Table 1 and some Related-work statements
+    (papers not on disk), the OpenFace timing of 11.3 s (only in §18.16), "OpenFace 2.2" (kept, §22.4).
+- **Final builds (tectonic):** paper 12 pages (p. 12 right column ends at 614 pt, about 5 free lines), supplement
+  12 pages, cover letter 1 page (dated December 3, 2026); no "??", no overfull box. `paper.pdf`, `ESM_1.pdf`,
+  `submission/cover_letter.pdf` replaced; both zips rebuilt by replacing only the changed members
+  (`AVB-Engage_LaTeX_source.zip`: `paper.tex`; `paper.bbl` is still valid because the cited keys are unchanged;
+  `AVB-Engage_JAIHC_submission.zip`: `paper.tex`, the three PDFs, `cover_letter.tex`, `README.md`). 383 tests pass.
+
+**Overleaf (2026-12-03, Yuvraj: "update overleaf").** Before the upload, `paper.tex` and `supplementary.tex` on
+Overleaf were compared with the 2026-12-02 versions by SHA-256 (hash computed in the page from the editor's text):
+equal, so no edit made there was lost. Uploaded and overwritten: `SpringerNature/{paper.tex, supplementary.tex}` and
+`submission/{cover_letter.tex, README.md}` (the two `.tex` files and the checklist a second time after the
+checkers' fixes); each equals the repository file by SHA-256 afterwards (`paper.tex` 442e6db1…, `supplementary.tex`
+356cbe4d…, `cover_letter.tex` 77a35bdf…, `README.md` a1666501…). Overleaf builds (pdfLaTeX): **paper 12 pages**,
+0 errors, 3 warnings (the known hyperref bookmark ones), 0 overfull boxes, the right column of p. 12 about 5–6
+lines short of the left; **supplement 12 pages**, 0 errors, 0 warnings, Tables S11–S13 on the last page. The main
+document is `paper.tex` again.
+
+**Still to do before Submit:** Professor Sanchita sees the changes (she approved the 2026-12-02 text); in the Snapp
+draft, replace the manuscript zip, `ESM_1.pdf` and the cover letter, and correct the last sentence of the abstract
+typed into the form ("… against 67.61% for the best baseline trained on the training split."); the Snapp draft
+still holds the 2026-12-02 files. Committed, pushed to `development` and merged into `main` on 2026-12-03 (the diff
+was scanned first: no account number, no absolute path, no Overleaf project ID, no token).
