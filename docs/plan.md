@@ -3935,6 +3935,17 @@ Files step. Done there, signed in as Yuvraj, nothing typed that needs a password
 - *Not done, Yuvraj's:* the two attestations of the Declarations step, the terms box of the Review step and
   "Submit manuscript" are untouched. Professor Sanchita has not yet seen the 2026-12-03 changes.
 
+**Submitted (2026-12-03).** Yuvraj submitted the draft himself after Professor Sanchita's approval and his own check
+of the paper and the declarations ("Professor Sanchita has approved it … I've read it … I'm done"). The Snapp
+submission page (Submission details) reads: status "We've received your submission and are now running technical
+checks", history "Submission received on 03 December 2026" and "Submission is under technical check on 03 December
+2026", type research, version v.1.0, manuscript file `AVB-Engage_LaTeX_source.pdf`; journal mail goes to Yuvraj's
+personal Gmail address. No journal manuscript number is shown yet; record it here when the journal assigns it. The
+submitted sources are `paper.tex` `eab2992b…`, `supplementary.tex` `356cbe4d…`, as in `main` at `45b0194`. Next:
+the technical check, then editor assignment; both authors may link their ORCID iDs in their Springer Nature accounts
+before acceptance (Yuvraj had no iD on that day); keep the preprint disclosure, and after acceptance add the DOI and
+never post the publisher's PDF (see the repository memory).
+
 **Later the same day, two decisions by Yuvraj.** (1) No sentence in §3.1 listing the differences from AVT-CA
 ("let's leave it"). (2) The Table 1 note with the 69.29 is removed; the number stays in the §5.1 sentence, which is
 the one place where the paper states it.
