@@ -30,8 +30,9 @@
 > baseline trained on the training split" (the dataset paper also reports 69.29 for a fusion retrained with the
 > validation split), Fig. 2 caption and modality-dropout wording made exact, five small corrections in Online
 > Resource 1. Builds 12 pp each, locally and on Overleaf; zips rebuilt; committed, pushed and merged into `main`.
-> **Before Submit:** Professor Sanchita's look at the changes, then the Snapp draft (manuscript zip, `ESM_1.pdf`,
-> cover letter, last sentence of the abstract), which still holds the 2026-12-02 files.
+> The Snapp draft was updated the same day (manuscript zip, `ESM_1.pdf`, cover letter, abstract; generated PDF 12 pp,
+> new version). **Before Submit:** Professor Sanchita's look at the changes; then Yuvraj's own check of the
+> generated PDF, his three tick boxes and "Submit manuscript".
 >
 > All numbers below this block are historical; the sections dated 2026-09-12 at the bottom are current.
 

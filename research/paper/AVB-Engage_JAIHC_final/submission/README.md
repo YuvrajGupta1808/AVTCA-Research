@@ -15,9 +15,11 @@ dropout is called a token-level form. `supplementary.tex` has a new paragraph an
 participant count of Table S8, and four small corrections (two rounded values, gradient clipping in one sweep run,
 the head-pose channels of frames without a face). The cover letter uses the same comparison wording. `paper.pdf`,
 `ESM_1.pdf`, `cover_letter.pdf` and both zips were rebuilt from these sources (12 pages each for the paper and the
-supplement), and the Overleaf project was updated the same day. **The Snapp draft still holds the 2026-12-02
-files:** replace the manuscript zip, `ESM_1.pdf` and the cover letter there, and correct the last sentence of the
-abstract typed into the form.
+supplement), and the Overleaf project was updated the same day. **The Snapp draft was updated the same day too:**
+the manuscript zip, `ESM_1.pdf` and the cover letter were replaced (each equal to the local file by SHA-256), the
+abstract in the form was replaced by the paper's abstract in plain text, and Snapp's generated PDF is the new
+version at 12 pages. Left for the corresponding author: his own check of that PDF, the three tick boxes and
+"Submit manuscript".
 
 ## What was checked
 
