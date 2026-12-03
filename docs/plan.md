@@ -3844,7 +3844,9 @@ development, merging into main").**
   the 69.29:
   - abstract: "against 67.61% for the best baseline trained on the training split" (249 words; limit 250);
   - §4.2: "the only published models evaluated on the official test split" (was "results");
-  - Table 1: note a on the fusion row, "69.29 if retrained on training + validation data"; the EmotiW note is now b;
+  - Table 1: at first note a on the fusion row ("69.29 if retrained on training + validation data"); **removed the
+    same day at Yuvraj's request** ("let's remove the training note … it does not look good"), so the EmotiW note
+    is a again and the 69.29 is stated once, in §5.1;
   - §5.1: "against 67.61% for the best baseline (69.29% for the fusion baseline retrained with the validation
     split added)";
   - §5.3: "the two best baselines" (was "the two best published baselines"); 67.61 − 66.50 = 1.11 unchanged;
@@ -3910,4 +3912,10 @@ document is `paper.tex` again.
 draft, replace the manuscript zip, `ESM_1.pdf` and the cover letter, and correct the last sentence of the abstract
 typed into the form ("… against 67.61% for the best baseline trained on the training split."); the Snapp draft
 still holds the 2026-12-02 files. Committed, pushed to `development` and merged into `main` on 2026-12-03 (the diff
-was scanned first: no account number, no absolute path, no Overleaf project ID, no token).
+was scanned first: no account number, no absolute path, no Overleaf project ID, no token). The removal of the
+Table 1 note followed as a separate commit on `development`, with `paper.tex` and the checklist uploaded to Overleaf
+again (paper 12 pages, 0 errors) and the PDFs and zips rebuilt.
+
+**Later the same day, two decisions by Yuvraj.** (1) No sentence in §3.1 listing the differences from AVT-CA
+("let's leave it"). (2) The Table 1 note with the 69.29 is removed; the number stays in the §5.1 sentence, which is
+the one place where the paper states it.
