@@ -31,7 +31,7 @@ gradient-boosting model is deterministic.
 | Model | Top-1 (%) | Adjacent (%) | MAE (levels) | Macro-F1 |
 |---|---:|---:|---:|---:|
 | Majority-class predictor | 50.27 | 68.84 | 1.012 | 16.73 |
-| Best published test-split result: Transformer on OpenFace features (Singh et al., ICMI 2023) | 67.61 | – | – | – |
+| Best published baseline trained on the training split: Transformer on OpenFace features (Singh et al., ICMI 2023; their fusion model retrained on training + validation is reported at 69.29) | 67.61 | – | – | – |
 | A. Audio-visual network | 66.27 ± 0.45 | 91.55 | 0.440 | 52.31 |
 | B. Gradient boosting | 66.27 | 89.01 | 0.476 | 50.04 |
 | B. Segment Transformer | 66.99 ± 0.93 | 87.90 | 0.487 | 49.45 |
@@ -277,6 +277,7 @@ run the networks.
 | `scripts/paper/decoding_gain.py` | argmax against expected-level decoding for every network and member → `results/paper_jaihc/decoding_gain.json` |
 | `scripts/paper/data_quirks.py` | OpenFace detection rates and silent audio tracks → `results/paper_jaihc/data_quirks.json` |
 | `scripts/paper/equal_weights.py` | the equal-weight fusion → `results/paper_jaihc/equal_weights.json` |
+| `scripts/paper/fusion_components.py` | the fusion with one member removed (no network; video-only network), under thresholds and argmax, with paired tests → `results/paper_jaihc/fusion_components.json` |
 
 The fourteen-run fine-tuning sweep of Online Resource 1, Table S2 was run from `scripts/night/`, with queue files
 and `collect.py`.
