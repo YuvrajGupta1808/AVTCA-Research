@@ -3908,13 +3908,32 @@ checkers' fixes); each equals the repository file by SHA-256 afterwards (`paper.
 lines short of the left; **supplement 12 pages**, 0 errors, 0 warnings, Tables S11–S13 on the last page. The main
 document is `paper.tex` again.
 
-**Still to do before Submit:** Professor Sanchita sees the changes (she approved the 2026-12-02 text); in the Snapp
-draft, replace the manuscript zip, `ESM_1.pdf` and the cover letter, and correct the last sentence of the abstract
-typed into the form ("… against 67.61% for the best baseline trained on the training split."); the Snapp draft
-still holds the 2026-12-02 files. Committed, pushed to `development` and merged into `main` on 2026-12-03 (the diff
+**Still to do before Submit:** Professor Sanchita sees the changes (she approved the 2026-12-02 text). The Snapp
+draft was brought up to date later the same day (below); what remains there is Yuvraj's: his check of the generated
+PDF, the three tick boxes and "Submit manuscript". Committed, pushed to `development` and merged into `main` on 2026-12-03 (the diff
 was scanned first: no account number, no absolute path, no Overleaf project ID, no token). The removal of the
 Table 1 note followed as a separate commit on `development`, with `paper.tex` and the checklist uploaded to Overleaf
 again (paper 12 pages, 0 errors) and the PDFs and zips rebuilt.
+
+**Snapp draft updated (2026-12-03, Yuvraj: "update the Snapp draft with the new files").** The unsubmitted draft is
+not listed under "Your submissions" (that page says "No records found"); it was reopened through the address of its
+Files step. Done there, signed in as Yuvraj, nothing typed that needs a password:
+- *Files:* `AVB-Engage_LaTeX_source.zip` uploaded over the old one (Snapp keeps one manuscript and re-extracts title,
+  abstract, authors, data availability and contributions); the old `ESM_1.pdf` removed and the new one uploaded.
+- *Details:* the re-extracted abstract again held `\ournet{}` (3×) and `\%` (2×); the field was replaced by the
+  paper's abstract in plain text (1,564 characters, 249 words, ending "… against 67.61% for the best baseline
+  trained on the training split."); title and topic (Area 1) unchanged; the new `cover_letter.pdf` (dated December 3,
+  2026) uploaded over the old one.
+- *Authors, Declarations:* unchanged by the re-extraction (two authors, SFSU Department of Computer Science,
+  Yuvraj the responsible corresponding author, the paper's contributions and data availability statements, no
+  competing interests, no funding); Research Square In Review still opted in.
+- *Check:* the three files served by Snapp equal the local files by SHA-256 (zip 5d31ac61…, 1,323,141 bytes;
+  `ESM_1.pdf` 827de873…, 145,209 bytes; `cover_letter.pdf` 276fca57…, 15,381 bytes). Snapp's generated PDF, read in
+  the page without downloading it: 12 pages; the abstract ends with the new sentence, the Fig. 2 caption has the new
+  star wording, "a token-level form of modality dropout" and the §5.4.3 sentence are there, 69.29 appears once and
+  the Table 1 note is absent. Warnings: only the three hyperref bookmark ones.
+- *Not done, Yuvraj's:* the two attestations of the Declarations step, the terms box of the Review step and
+  "Submit manuscript" are untouched. Professor Sanchita has not yet seen the 2026-12-03 changes.
 
 **Later the same day, two decisions by Yuvraj.** (1) No sentence in §3.1 listing the differences from AVT-CA
 ("let's leave it"). (2) The Table 1 note with the 69.29 is removed; the number stays in the §5.1 sentence, which is

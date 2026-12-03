@@ -1511,5 +1511,8 @@ Yuvraj's request); 70.29 is still above it. Two more wording facts
 from the same check: the AVT-CA code this repository was forked from already trains with input-level modality
 dropout by default (`--mask softhard`), so the Fig. 2 caption says the starred blocks "differ from AVT-CA", and
 §3.1.5 says "a token-level form of modality dropout". Lesson: read every row of a source table, and check a
-"best published" claim against the dataset paper itself each time it is restated. Overleaf, the PDFs and both zips
-hold the 2026-12-03 version; the Snapp draft does not yet.
+"best published" claim against the dataset paper itself each time it is restated. Overleaf, the PDFs, both zips and
+the Snapp draft hold the 2026-12-03 version. Snapp facts from updating the draft: an unsubmitted draft is not listed
+under "Your submissions" and is reached through the address of one of its steps; uploading a new manuscript replaces
+the old one and re-extracts the abstract with its LaTeX macros, so the abstract field has to be fixed again each
+time; a supplementary file has to be removed before its replacement is uploaded.
