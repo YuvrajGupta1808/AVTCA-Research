@@ -3944,7 +3944,9 @@ personal Gmail address. No journal manuscript number is shown yet; record it her
 submitted sources are `paper.tex` `eab2992b…`, `supplementary.tex` `356cbe4d…`, as in `main` at `45b0194`. Next:
 the technical check, then editor assignment; both authors may link their ORCID iDs in their Springer Nature accounts
 before acceptance (Yuvraj had no iD on that day); keep the preprint disclosure, and after acceptance add the DOI and
-never post the publisher's PDF (see the repository memory).
+never post the publisher's PDF (see the repository memory). The record was merged into `main` (`cd16169`) and the
+submitted version tagged `jaihc-submitted-2026-12-03` (Yuvraj: "Yes, merge and tag"); paper, code and scripts at the
+tag are identical to `45b0194`.
 
 **Later the same day, two decisions by Yuvraj.** (1) No sentence in §3.1 listing the differences from AVT-CA
 ("let's leave it"). (2) The Table 1 note with the 69.29 is removed; the number stays in the §5.1 sentence, which is
