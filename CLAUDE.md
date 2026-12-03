@@ -111,7 +111,9 @@ alignment, plan E11) and the `ia` gate (the attended output is now added residua
    Engagement Recognition" (JAIHC, 12 pages + Online Resource 1) is in `research/paper/AVB-Engage_JAIHC_final/`.
    Headline: 70.29 ± 0.14% test top-1 on the official EngageNet split. The audio-visual network alone reaches
    66.27 ± 0.45; block B is gradient boosting + a segment Transformer on OpenFace statistics; late fusion uses fixed
-   weights 0.6/0.2/0.2 with expected-level thresholds fitted on validation. The journal upload is Yuvraj's. History:
+   weights 0.6/0.2/0.2 with expected-level thresholds fitted on validation. **Submitted to JAIHC on 2026-12-03** by
+   Yuvraj through Snapp (Springer Nature submission ID 68bc1504-…, v1.0; technical check in progress; Research Square
+   In Review opted in); the submitted version is the one in the folder above. History:
    `docs/plan.md` §18–§22.
 2. **Own engagement dataset (planned).** Online classroom engagement on a 5-level ordinal scale + binary confusion
    flag, recorded on Zoom with per-participant audio. The engagement code (EngageNet loader, alignment, modality

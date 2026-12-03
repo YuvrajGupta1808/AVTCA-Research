@@ -1516,3 +1516,11 @@ the Snapp draft hold the 2026-12-03 version. Snapp facts from updating the draft
 under "Your submissions" and is reached through the address of one of its steps; uploading a new manuscript replaces
 the old one and re-extracts the abstract with its LaTeX macros, so the abstract field has to be fixed again each
 time; a supplementary file has to be removed before its replacement is uploaded.
+
+## AVB-Engage submitted to JAIHC (2026-12-03)
+
+Yuvraj submitted the paper himself on 2026-12-03 through Snapp, after Professor Sanchita's approval. The submission
+page is `submission-details/<submission ID>` on submission.springernature.com (the ID is the former draft ID); on the
+day it showed "Submission received", technical check in progress, version v1.0, and no journal manuscript number yet.
+Journal mail goes to his personal Gmail address. The submitted version is `main` at `45b0194` (`paper.tex`
+`eab2992b…`). From now on, changes to the manuscript go through the journal (revision), not through the draft.
