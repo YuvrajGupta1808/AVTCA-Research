@@ -10,7 +10,7 @@ in `paper.tex`, `supplementary.tex` and `references.bib`, and the PDFs and this 
 documents: `paper.tex` has one new sentence in Section 5.4.3 (the fusion without the network and with the video-only
 network), the comparison wording now says "the best baseline trained on the training split" (abstract, Sections 5.1
 and 5.3, Conclusion; the EngageNet paper also reports 69.29% for its fusion model retrained on training + validation
-data, now note a of Table 1), the Fig. 2 caption says the starred blocks "differ from AVT-CA", and the modality
+data, stated once, in Section 5.1), the Fig. 2 caption says the starred blocks "differ from AVT-CA", and the modality
 dropout is called a token-level form. `supplementary.tex` has a new paragraph and Table S13, a footnote on the
 participant count of Table S8, and four small corrections (two rounded values, gradient clipping in one sweep run,
 the head-pose channels of frames without a face). The cover letter uses the same comparison wording. `paper.pdf`,
