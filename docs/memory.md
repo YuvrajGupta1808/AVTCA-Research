@@ -1506,7 +1506,8 @@ Table 5 of the EngageNet paper has a third row, "Train+Validation 69.29": the fu
 training and validation splits together (the table does not name the evaluation split; test is the only one left).
 From August to December every document said "67.61 is the best published test-split result". The paper now compares
 against "the best baseline trained on the training split" (abstract, §5.1, §5.3, Conclusion, Fig. S1, cover letter,
-root README) and gives the 69.29 in note a of Table 1 and in §5.1; 70.29 is still above it. Two more wording facts
+root README) and gives the 69.29 once, in §5.1 (a note in Table 1 was added and then removed the same day at
+Yuvraj's request); 70.29 is still above it. Two more wording facts
 from the same check: the AVT-CA code this repository was forked from already trains with input-level modality
 dropout by default (`--mask softhard`), so the Fig. 2 caption says the starred blocks "differ from AVT-CA", and
 §3.1.5 says "a token-level form of modality dropout". Lesson: read every row of a source table, and check a

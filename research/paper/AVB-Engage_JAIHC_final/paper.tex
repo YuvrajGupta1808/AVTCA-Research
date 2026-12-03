@@ -189,18 +189,18 @@ Work & Model & Input & Split & Top-1 (\%)\\
  & TCN & G+HP+AU & Test & 65.60\\
  & Transformer & G+HP+AU & Test & 67.61\\
  & Transformer & MARLIN & Test & 65.20\\
- & Transformer & G+HP+AU, MARLIN & Test$^{a}$ & 66.50\\
+ & Transformer & G+HP+AU, MARLIN & Test & 66.50\\
 \citet{vedernikov2024tcct} & TCCT-Net & Head pose & Validation & 68.91\\
 \citet{abedi2024stgcn} & Ordinal ST-GCN & Facial landmarks & Validation & 71.24\\
 \citet{augusma2026vemd} & VE-MD & Video & Validation & 68.98\\
 \citet{vedernikov2026priornet} & PriorNet & Face video & Validation & 73.58\\
-\citet{qin2026glpfusion} & GLP-fusion & Face, key points, rPPG & Own split$^{b}$ & 63.78\\
+\citet{qin2026glpfusion} & GLP-fusion & Face, key points, rPPG & Own split$^{a}$ & 63.78\\
 \midrule
 Ours & \ournet & Face, audio, G+HP+AU & Test & 70.29\\
 \botrule
 \end{tabular*}
 \begin{tablenotes}
-\item $^{a}$69.29 if retrained on training + validation data; $^{b}$EmotiW 2023 data \citep{dhall2023emotiw}, re-partitioned by the authors
+\item $^{a}$EmotiW 2023 data \citep{dhall2023emotiw}, re-partitioned by the authors
 \end{tablenotes}
 \end{table*}
 
